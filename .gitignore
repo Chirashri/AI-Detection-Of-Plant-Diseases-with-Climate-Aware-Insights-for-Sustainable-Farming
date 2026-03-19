@@ -1,0 +1,64 @@
+# =========================
+# FRONTEND (React)
+# =========================
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# =========================
+# BACKEND (Python)
+# =========================
+backend/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
+
+# Virtual environments
+backend/venv/
+backend/.venv/
+
+# Environment files
+backend/.env
+
+# =========================
+# ML / MODEL FILES (IMPORTANT)
+# =========================
+backend/*.h5
+backend/*.pkl
+backend/*.joblib
+
+# (Optional: if large datasets)
+backend/dataset/
+backend/idata/
+
+# =========================
+# UPLOADS (user generated)
+# =========================
+backend/uploads/
+
+# =========================
+# LOGS
+# =========================
+*.log
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / EDITOR
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# ROOT FILES
+# =========================
+.env.example
+
+
+backend/models/
+*.h5
+*.pkl

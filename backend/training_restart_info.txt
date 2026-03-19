@@ -1,0 +1,25 @@
+Training Restarted with Improved Settings
+==========================================
+
+Date: 2025-12-07
+Time: Training restarted after stopping at epoch 51
+
+Changes Made:
+- Early stopping patience: 50 -> 200 epochs
+- Min delta: 0.0001 -> 0.0 (any improvement counts)
+- Fine-tuning patience: 30 -> 100 epochs
+- Training will now continue much longer
+
+Expected Behavior:
+- Training will run for up to 100 epochs (initial phase)
+- Then fine-tuning for up to 100 epochs
+- Early stopping only after 200 epochs without improvement
+- Target: 85%+ validation accuracy
+
+The model will train until it reaches 85%+ accuracy or completes all epochs.
+This ensures proper training completion.
+
+
+
+
+
